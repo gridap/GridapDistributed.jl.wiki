@@ -8,3 +8,4 @@
      ```
      mpirun -np 4 julia -J ./Gridapv0.10.4.so --project=. test/MPIPETScDistributedPoissonTests.jl
      ```
+4. Precompilation issues of MPI.jl in parallel runs. See [here](https://juliaparallel.github.io/MPI.jl/latest/knownissues/#Julia-module-precompilation-1) for more details.
