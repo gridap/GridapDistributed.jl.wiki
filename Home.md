@@ -15,10 +15,14 @@
 ```
 Hi,
 
-I am really not sure what can be done here. You are running an mpi julia program that in turn calls petsc. It looks like both petsc and julia have its own signal handlers so potentially may overwrite core dump settings. I am not sure how julia is calling PetscInitialize() but if does call it directly, you may try adding -no_signal_handler to it. It appears you can also put it into ~username/.petscrc (
+I am really not sure what can be done here. You are running an mpi julia program that in turn 
+calls petsc. It looks like both petsc and julia have its own signal handlers so potentially may overwrite 
+core dump settings. I am not sure how julia is calling PetscInitialize() but if does call it directly,
+ you may try adding -no_signal_handler to it. It appears you can also put it into ~username/.petscrc (
 https://www.mcs.anl.gov/petsc/petsc-current/docs/manualpages/Sys/PetscInitialize.html)
 
-Alternatively, it could be that ulimit -c setting is not propagating to all nodes ... and yes, it doesn't. I guess you can try using a wrapper to set it on all nodes (wrapper.csh):
+Alternatively, it could be that ulimit -c setting is not propagating to all nodes ... and yes,
+ it doesn't. I guess you can try using a wrapper to set it on all nodes (wrapper.csh):
 
 #!/bin/tcsh
 limit coredumpsize 0
