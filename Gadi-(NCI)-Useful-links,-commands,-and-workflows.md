@@ -25,3 +25,13 @@ The correct command to analyse the files for the `/scratch` and `/gdata` filesys
 For the `/home` filesystem, the following command should work:
 
 `quota -s`
+
+### Workflow for `Gridap.jl` (serial computations)
+
+To be added ...
+
+### Workflow for `GridapDistributed.jl` (parallel computations)
+
+Work in progress ...
+
+
