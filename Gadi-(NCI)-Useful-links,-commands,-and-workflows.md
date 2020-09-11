@@ -16,7 +16,7 @@ Use the `nci_account` command to check for the amount of KSUs **used**, granted,
 
 In order to check if the amount of files and the total space used by the project members are close to the disk quota. 
 
-The correct command to analyse the files for the `/scratch` and `/gdata` filesystem is:
+The commands to analyse the files for the `/scratch` and `/gdata` filesystem are:
 
 `nci-files-report`
 
