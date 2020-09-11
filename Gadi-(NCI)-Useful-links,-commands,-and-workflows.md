@@ -8,22 +8,18 @@ I will speak with @sbadiafempar to see how we can augment this threshold.
 
 ### Know-how acquired so far
 
+**Project's budget**
+
 Use the `nci_account` command to check for the amount of KSUs **used**, granted, etc. 
  
 **Disk quota**
 
 In order to check if the amount of files and the total space used by the project members are close to the disk quota. The correct command to analyse the files for the /scratch and /gdata filesystem is:
 
-**nci-files-report**
+`nci-files-report`
 
-**lquota**
+`lquota`
 
-For the /home filesystem, the following command should work:
+For the `/home` filesystem, the following command should work:
 
 **quota -s**
-
-Currently, we have the following limits, in the scratch folder, in our project (bt62):
-
-|         fs   |   Usage  |   Quota  |  Limit  |  iUsage | iQuota | iLimit |
-| ------------ | -------- | -------- | ------- | ------- | ------ | ------ |
-| bt62 scratch |  44.51GB |  3.0TB   |  6.0TB  |  361138 | 413000 | 826000 |
