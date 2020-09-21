@@ -30,20 +30,20 @@ For the `/home` filesystem, the following command should work:
 `quota -s`
 
 ### Downloading Julia on the cluster  
-To install julia in your directory on the cluster, first login to Gadi. Open the terminal and run:
+To install Julia in your directory on the cluster, first login to Gadi. Open the terminal and run:
 `ssh abc123@gadi.nci.org.au`
 
-Change to the directory where you would like the julia installation (it is recommended that it is installed in the `/home` directory) and execute the command: 
+Change to the directory where you would like the Julia installation (it is recommended that it is installed in the `/home` directory) and execute the command: 
 `wget https://julialang-s3.julialang.org/bin/linux/x64/1.4/julia-1.4.2-linux-x86_64.tar.gz`
 
-This link is obtained from https://julialang.org/downloads/ (look here if a different julia version is required).
+This link is obtained from https://julialang.org/downloads/ (look here if a different Julia version is required).
 
 And, finally, untar it:
 `tar xvzf julia-1.4.2-linux-x86_64.tar.gz`
 
 ### Workflow for `Gridap.jl` (serial computations)
 
-In this section, the steps for running a serial julia process non-interactively using a single Gadi node is described. 
+In this section, the steps for running a serial Julia process non-interactively using a single Gadi node is described. 
 
 **Job script**
 
