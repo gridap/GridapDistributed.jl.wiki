@@ -2,7 +2,7 @@
 - https://my.nci.org.au/mancini/login (to check accounting, project, remaining budget, etc.)
 - https://opus.nci.org.au/display/Help/Preparing+for+Gadi (preliminar user's manual). **NOTE**: do not confuse Gadi with Raijin. The latter one was the old system.  It was decommissioned at the end of 2019.
 - https://opus.nci.org.au/display/Help/Gadi+Queue+Limits. We can exploit **at most** 20736 Gadi cores (432 nodes).
-I will speak with @sbadiafempar to see how we can augment this threshold.
+I will speak with @santiagobadia to see how we can augment this threshold.
 - NCI help (https://help.nci.org.au/)
 - NCI terms and conditions. https://nci.org.au/users/nci-terms-and-conditions-access
 
