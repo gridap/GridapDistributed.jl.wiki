@@ -29,6 +29,22 @@ For the `/home` filesystem, the following command should work:
 
 `quota -s`
 
+### Using Julia installation on the cluster  
+
+Symply use the following commands
+
+```
+module unload intel-mkl
+module load julia
+```
+
+After executing these, you should be able to execute, e.g., the `julia --version` command succesfully.
+
+```
+[am6349@gadi-login-01 ~]$ julia --version
+julia version 1.6.1
+```
+
 ### Downloading Julia on the cluster  
 To install Julia in your directory on the cluster, first login to Gadi. Open the terminal and run:
 `ssh abc123@gadi.nci.org.au`
