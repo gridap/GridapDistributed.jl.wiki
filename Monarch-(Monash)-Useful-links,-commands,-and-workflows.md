@@ -19,12 +19,16 @@ To check the quota and limit, follow the commands in https://docs.monarch.erc.mo
 In order to check if the amount of files and the total space used by the project members are close to the disk quota. 
 ​
 ​
+
 The commands to analyse the files for the `/scratch` filesystem is:
+
 ​
 `lfs quota -h -g "project_id" /mnt/lustre/scratch`
 ​
 ​
+
 For the `/home` filesystem, the following command should work:
+
 ​
 `quota -f /home`
 ​
@@ -45,11 +49,14 @@ julia version 1.3.1
 ```
 ​
 ### Downloading Julia on the cluster  
+
 To install Julia in your directory on the cluster, first login to MonARCH. Open the terminal and run:
 `ssh "username"@monarch.erc.monash.edu` (Replace "username" with your usename).
+
 ​
 Change to the directory where you would like the Julia installation (it is recommended that it is installed in the `/home` directory) and execute the command: 
 `wget https://julialang-s3.julialang.org/bin/linux/x64/1.6/julia-1.6.2-linux-x86_64.tar.gz`
+
 ​
 This link is obtained from https://julialang.org/downloads/ (look here if a different Julia version is required).
 ​
