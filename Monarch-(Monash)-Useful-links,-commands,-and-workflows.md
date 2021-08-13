@@ -17,8 +17,6 @@ To check the quota and limit, follow the commands in https://docs.monarch.erc.mo
 In order to check if the amount of files and the total space used by the project members are close to the disk quota. 
 ​
 ​
-​
-​
 The commands to analyse the files for the `/scratch` filesystem is:
 ​
 `lfs quota -h -g "project_id" /mnt/lustre/scratch`
