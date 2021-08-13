@@ -51,25 +51,33 @@ julia version 1.3.1
 ### Downloading Julia on the cluster  
 
 To install Julia in your directory on the cluster, first login to MonARCH. Open the terminal and run:
+
+
 `ssh "username"@monarch.erc.monash.edu` (Replace "username" with your usename).
 
 ​
-Change to the directory where you would like the Julia installation (it is recommended that it is installed in the `/home` directory) and execute the command: 
+Change to the directory where you would like the Julia installation (it is recommended that it is installed in the `/home` directory) and execute the command:
+
+ 
 `wget https://julialang-s3.julialang.org/bin/linux/x64/1.6/julia-1.6.2-linux-x86_64.tar.gz`
 
 ​
 This link is obtained from https://julialang.org/downloads/ (look here if a different Julia version is required).
 ​
 And, finally, untar it:
+
 ​
 `tar zxvf julia-1.6.2-linux-x86_64.tar.gz`
 ​
 In the `~/.bashrc` file, create a symbolic link to Julia by adding the line
+
 ​
 `export PATH="$PATH:/home/"username"/julia-1.6.2/bin`.
+
 ​
 After executing these, you should be able to execute, e.g., the `julia --version` command succesfully.
 ​
+
 ```
 -bash-4.2$ julia --version
 julia version 1.6.2
@@ -131,6 +139,7 @@ To login, open the terminal and run:
 `ssh username@monarch.erc.monash.edu`
 ​
 Once logged into the cluster, submit the freshly written job script using the command:
+
 `sbatch job_script.sh`
 ​
 To check on the progress of the job, use the command:
