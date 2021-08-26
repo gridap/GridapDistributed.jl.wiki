@@ -69,10 +69,12 @@ And, finally, untar it:
 ​
 `tar zxvf julia-1.6.2-linux-x86_64.tar.gz`
 ​
-In the `~/.bashrc` file, create a symbolic link to Julia by adding the line
+In the `~/.profile` file, add Julia to the PATH by adding the line
 
 ​
-`export PATH="$PATH:/home/"username"/julia-1.6.2/bin`.
+`export PATH="$PATH:~/julia-1.6.2/bin`.
+
+(We also recommend to add `module load git`)
 
 ​
 After executing these, you should be able to execute, e.g., the `julia --version` command succesfully.
