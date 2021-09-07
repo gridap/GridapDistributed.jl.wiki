@@ -1,4 +1,11 @@
+# Pre-requesites
+
+* Cmake 
+* Python 2. **The configure script needs Python 2** 
+
 # Compilation instructions 
+
+
 
 1. Download the latest version of PETSc source codes [here](https://www.mcs.anl.gov/petsc/download/index.html).
 2. Configure sources of PETSc and compile them. We used in particular the following set of commands. If we want to compile PETSc in release mode, then use `--with-debugging=0`.
@@ -9,7 +16,8 @@
     export PETSC_ARCH=x86_64       # or any other identifying text for your machine
     ./configure --with-cc=mpicc --with-cxx=mpicxx \
     --with-fc=mpif90 -with-blas-lapack-dir=$MKLROOT \
-    --download-mumps --download-scalapack --download-parmetis --download-metis --download-ptscotch --with-debugging \
+    --download-mumps --download-scalapack --download-parmetis \
+    --download-metis --download-ptscotch --with-debugging \
     --with-x=0 --with-shared=1 --with-mpi=1 --with-64-bit-indices  
     make                           #  compile PETSc
      ```
@@ -19,5 +27,5 @@
 
 # References 
 
+* Installation instructions: https://petsc.org/release/install/
 * https://petsc.org/release/docs/manualpages/Mat/MATSOLVERMUMPS.html
-* 
