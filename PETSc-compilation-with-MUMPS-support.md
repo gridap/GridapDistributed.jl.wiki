@@ -1,13 +1,7 @@
-# Pre-requesites
-
-* Cmake 
-* Python 2. **The configure script needs Python 2** 
-
 # Compilation instructions 
 
-
-
 1. Download the latest version of PETSc source codes [here](https://www.mcs.anl.gov/petsc/download/index.html).
+2. Ensure that you have an installation of Python 3 in your system. Run `python --version` to retrieve the Python interpreter version.
 2. Configure sources of PETSc and compile them. We used in particular the following set of commands. If we want to compile PETSc in release mode, then use `--with-debugging=0`.
 
     ```bash
