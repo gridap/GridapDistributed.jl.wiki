@@ -1,8 +1,8 @@
 # Compilation instructions 
 
-1. Download the latest version of PETSc source codes [here](https://www.mcs.anl.gov/petsc/download/index.html).
+1. Download the latest version of PETSc source codes [here](https://www.mcs.anl.gov/petsc/download/index.html). Ensure that your system fulfills the pre-requisites [here](https://petsc.org/release/install/install_tutorial/#prerequisites)
 2. Ensure that you have an installation of Python 3 in your system. Run `python --version` to retrieve the Python interpreter version.
-2. Configure sources of PETSc and compile them. We used in particular the following set of commands. If we want to compile PETSc in release mode, then use `--with-debugging=0`.
+3. Configure sources of PETSc and compile them. We used in particular the following set of commands. If we want to compile PETSc in release mode, then use `--with-debugging=0`.
 
     ```bash
     cd petsc-3.15.4
