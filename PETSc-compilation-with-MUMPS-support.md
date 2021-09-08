@@ -19,6 +19,8 @@
 
 **IMPORTANT NOTE**: I have tested PETSc 3.15.4 + MUMPs 5.3.5 along with `GridapDistributed.jl` Poisson driver as in this commit https://github.com/gridap/GridapDistributed.jl/commit/7a4b7364e2dc295ddcd9a162e43314a3f880bbdb and it seems to work smoothly.
 
+**IMPORTANT NOTE**: `PETSC_jll` does not currently come with MUMPS support. See https://github.com/JuliaParallel/PETSc.jl/issues/146 and https://github.com/gridap/GridapDistributed.jl/runs/3540494221#step:7:69
+
 # References 
 
 * Installation instructions: https://petsc.org/release/install/
