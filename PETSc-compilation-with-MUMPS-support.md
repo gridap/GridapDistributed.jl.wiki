@@ -15,9 +15,7 @@
     --with-x=0 --with-shared=1 --with-mpi=1 --with-64-bit-indices  
     make                           #  compile PETSc
      ```
-**IMPORTANT NOTE**: Grab the values of the `PETSC_DIR` and `PETSC_ARCH` variables. They will be required later on.
-
-
+**IMPORTANT NOTE**: Grab the values of the `PETSC_DIR` and `PETSC_ARCH` variables. They will be required later on. See [here](https://github.com/gridap/GridapDistributedPETScWrappers.jl#installation-usage-instructions) for more details.
 
 # References 
 
