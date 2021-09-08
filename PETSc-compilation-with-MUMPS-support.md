@@ -22,4 +22,5 @@
 # References 
 
 * Installation instructions: https://petsc.org/release/install/
-* https://petsc.org/release/docs/manualpages/Mat/MATSOLVERMUMPS.html
+* PETSc-MUMPS interface documentation https://petsc.org/release/docs/manualpages/Mat/MATSOLVERMUMPS.html
+* MUMPs documentation http://mumps.enseeiht.fr/doc/userguide_5.4.1.pdf
