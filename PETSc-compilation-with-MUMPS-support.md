@@ -17,6 +17,8 @@
      ```
 **IMPORTANT NOTE**: Grab the values of the `PETSC_DIR` and `PETSC_ARCH` variables. They will be required later on. See [here](https://github.com/gridap/GridapDistributedPETScWrappers.jl#installation-usage-instructions) for more details.
 
+**IMPORTANT NOTE**: I have tested PETSc 3.15.4 + MUMPs 5.3.5 along with `GridapDistributed.jl` Poisson driver as in this commit https://github.com/gridap/GridapDistributed.jl/commit/7a4b7364e2dc295ddcd9a162e43314a3f880bbdb and it seems to work smoothly.
+
 # References 
 
 * Installation instructions: https://petsc.org/release/install/
