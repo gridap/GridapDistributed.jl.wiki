@@ -98,7 +98,6 @@ To batch any job to the cluster, whether it be serial or parallel, we must desig
 #SBATCH --job-name=MyJob
 #SBATCH --time=00:05:00
 #SBATCH --ntasks=1
-#SBATCH --mem-per-cpu=4096
 #SBATCH --cpus-per-task=1
 #SBATCH --output=MyJob.out
 #SBATCH --error=MyJob.err
@@ -118,7 +117,7 @@ The header lines are prepended with `#SBATCH` and include the specifications for
 ​
 * `#SBATCH --ntasks=1` This specifies the number of tasks that should be created for this job.
 ​
-* `#SBATCH --cpus-per-task=1` `#SBATCH --mem-per-cpu=4096` With these options we specify the number of cpu's and memory required. For a serial job, we only require 1 cpu. Each cpu has 4GB of memory, which is ok for most serial jobs.
+* `#SBATCH --cpus-per-task=1`  With these options we specify the number of cpu's  required. For a serial job, we only require 1 cpu.
    ​
 * `#SBATCH --output=MyJob.out` , `#SBATCH --error=MyJob.err`The results of the program (output messages to screen) are written into batch files. With --output (-o) and --error(-e) we set the location for the output of our code and any error messages.
 ​
