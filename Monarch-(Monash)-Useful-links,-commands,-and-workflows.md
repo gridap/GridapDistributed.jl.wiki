@@ -113,7 +113,7 @@ The header lines are prepended with `#SBATCH` and include the specifications for
 ​
 * `#SBATCH --job-name=MyJob` With -J or --jobname we specify the name of the job, "MyJob" in this example.
 ​
-* `#SBATCH --time=00:05:00` With this option we specify the time the job will spend on the node. Only the time used will be charged to the project. However, on the other hand, if the job exceeds the time specified here it will be terminated.
+* `#SBATCH --time=00:05:00` With this option we specify the time the job will spend on the node. If the job exceeds the time specified here it will be terminated.
 ​
 * `#SBATCH --ntasks=1` This specifies the number of tasks that should be created for this job.
 ​
