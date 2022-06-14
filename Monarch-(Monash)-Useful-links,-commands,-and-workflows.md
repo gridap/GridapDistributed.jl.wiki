@@ -38,14 +38,15 @@ Simply use the following commands
 ​
 ```
 module unload intel-mkl
-module load julia
+module unload julia
+module load julia/1.6.1
 ```
 ​
 After executing these, you should be able to execute, e.g., the `julia --version` command succesfully.
 ​
 ```
 -bash-4.2$ julia --version
-julia version 1.3.1
+julia version 1.6.1
 ```
 ​
 ### Downloading Julia on the cluster  
