@@ -134,3 +134,17 @@ To check on the progress of the job, use the command:
 Work in progress ...
 
 
+### Known issues
+
+#### OpenMPI 4.x.x
+
+The (current) newest version of MPI (`OpenMPI 4.x.x`) experiences issues when calling the `HCOLL` library, which is used for collective communications. This problem is probably getting fixed for `OpenMPI 5.0.0+`, but until then some workarounds can be useful to avoid problems. 
+
+As a first option, one can try to set the running environment to 
+```
+export HCOLL_ML_DISABLE_SCATTERV=1
+export HCOLL_ML_DISABLE_BCAST=1
+```
+or as a last resort disable the library completely by running `mpiexec` with the flag `-mca coll_hcoll_enable 0`.
+
+
