@@ -5,6 +5,7 @@
 I will speak with @santiagobadia to see how we can augment this threshold.
 - NCI help (https://help.nci.org.au/)
 - NCI terms and conditions. https://nci.org.au/users/nci-terms-and-conditions-access
+- **NEW Intel Sapphire Rapids Nodes** (Mar,2023) https://opus.nci.org.au/display/Help/Sapphire+Rapids+Compute+Nodes
 
 ### Know-how acquired so far
 
