@@ -41,3 +41,5 @@ Best wishes
 
 Andrey
 ```
+
+6. https://stackoverflow.com/questions/329259/how-do-i-debug-an-mpi-program
