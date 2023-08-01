@@ -20,6 +20,6 @@ WIP ...
 
 * Run functions are now called `with_debug()` and `with_mpi()`. The number of parts has to be hard-coded in the function that each part calls.
 
-* Had to add functions `fetch_ghost_values_cache` and `fetch_ghost_values!` to GridapDistributed because exchange! in PArrays no longer provides the previous functionality.
+* Had to add functions `fetch_ghost_values_cache` and `fetch_ghost_values!` to GridapDistributed because exchange! in PArrays no longer provides the previous functionality. These functions can be waived using `PVector`s all the way through. TO-THINK which is more appropriate on a case-by-case basis.
 
 * `fetch_ghost_values!` returns a Julia `Task`, not an `AbstractPData` of `Task`s (as with PArrays v0.2)
