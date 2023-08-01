@@ -18,7 +18,5 @@ WIP ...
     end |> tuple_of_arrays
 ```
 
-
-
-
+* Run functions are now called `with_debug()` and `with_mpi()`. The number of parts has to be hard-coded in the function that each part calls.
 
