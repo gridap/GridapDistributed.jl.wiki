@@ -23,3 +23,7 @@ WIP ...
 * Had to add functions `fetch_ghost_values_cache` and `fetch_ghost_values!` to GridapDistributed because exchange! in PArrays no longer provides the previous functionality. These functions can be waived using `PVector`s all the way through. TO-THINK which is more appropriate on a case-by-case basis.
 
 * `fetch_ghost_values!` returns a Julia `Task`, not an `AbstractPData` of `Task`s (as with PArrays v0.2)
+
+* `PVector` constructors have changed quite a bit: 
+  - The constructors no longer use `PRanges` as inputs, use `partition(PRange)` instead.
+  - `PVector(scalar,ids)` no longer exists, use `pfill(scalar,ids)` instead. 
